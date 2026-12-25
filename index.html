@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>KitaSehat</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400..700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- Style CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header & Navigasi -->
+  <header class="top">
+    <span class="brand">
+      <img src="img/logo.png" alt="" width="36" height="36">
+      <span>Kita<b>Sehat</b></span>
+    </span>
+    <nav id="nav" class="nav" aria-label="Menu utama" hidden></nav>
+    <div id="who" class="who"></div>
+    <button class="burger" data-act="burger" aria-label="Menu" aria-expanded="false">
+      <i class="ri-menu-line"></i>
+      <i class="ri-close-line"></i>
+    </button>
+  </header>
+
+  <!-- Konten Halaman -->
+  <main id="app" class="main" aria-live="polite"></main>
+
+  <!-- Footer & Notifikasi -->
+  <footer class="foot">
+    © 2026 KitaSehat • Sistem Informasi Antrean <span class="br">dan Rekam Medis Klinik Pratama</span>
+  </footer>
+  <div id="toast" class="toast" role="status"></div>
+
+  <!-- Skrip JS -->
+  <script src="js/pages.js"></script>
+  <script src="js/app.js"></script>
+  <!-- Skrip Demo -->
+  <script src="js/demo.js"></script>
+</body>
+</html>
